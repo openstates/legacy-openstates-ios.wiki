@@ -1,5 +1,3 @@
-# Open States iOS 6 & 7 assets
-
 ## Splash screen images
 
 *Note that Open States reuses the splash screen image as a background on the iPad*.
