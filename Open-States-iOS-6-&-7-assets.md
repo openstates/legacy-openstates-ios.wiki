@@ -1,3 +1,7 @@
+Apple provided filename conventions that described the format and purpose of assets. These conventions aren't necessary in newer or upgraded iOS projects, but a naming convention is very handy. So including something descriptive, such as image dimensions, in the filename is useful, e.g. `Icon-120x120.png` rather than `Icon-smaller.png`.
+
+Also, Xcode compresses images, so running them through a tool like ImageOptim probably usn't useful. Here is [one article](http://bjango.com/articles/pngcompression/) that talks about why.
+
 ## Splash screen images
 
 *Note that Open States reuses the splash screen image as a background on the iPad*.
