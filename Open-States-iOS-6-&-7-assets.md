@@ -23,10 +23,10 @@ Visible in bg while using app on iPad
 
 | Resoltion | Image names |
 | --------- | ----------- |
-| 1024x768 px | StackedBackground-Portrait.png |
-| 1536x2048 px | StackedBackground-Portrait@2x.png |
-| 768x1024 px | StackedBackground-Landscape.png |
-| 2048x1536 px | StackedBackground-Landscape@2x.png |
+| 1024x768 px | `StackedBackground-Portrait.png` |
+| 1536x2048 px | `StackedBackground-Portrait@2x.png` |
+| 768x1024 px | `StackedBackground-Landscape.png` |
+| 2048x1536 px | `StackedBackground-Landscape@2x.png` |
 
 
 ## Icons
