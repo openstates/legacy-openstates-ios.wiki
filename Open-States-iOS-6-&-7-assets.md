@@ -21,7 +21,7 @@ Also, Xcode compresses images, so running them through a tool like ImageOptim pr
 
 Visible in bg while using app on iPad
 
-| Resoltion | Image names |
+| Resolution | Image names |
 | --------- | ----------- |
 | 1024x768 px | `StackedBackground-Portrait.png` |
 | 1536x2048 px | `StackedBackground-Portrait@2x.png` |
@@ -53,6 +53,16 @@ Do not include rounded corners on the icon. iOS rounds corners for you.
 | 50x50 px | `Icon-50.png` | iPad **spotlight** icon | None |
 
 Compiled from [Ivo Mynttinen's iOS 7 design cheat sheet](http://ivomynttinen.com/blog/the-ios-7-design-cheat-sheet/) and [Ivo Mynttinen's (iOS 6) design cheat sheet](http://ivomynttinen.com/blog/the-ios-design-cheat-sheet-volume-2/) and [Apple's iOS App Programming Guide](https://developer.apple.com/library/ios/documentation/iPhone/Conceptual/iPhoneOSProgrammingGuide/Introduction/Introduction.html).
+
+## iTunes artwork
+
+Used in the app store
+
+| Resolution | Image names |
+| --------- | ----------- |
+| 1024x1024 px | `iTunesArtwork.png` |
+|512x512 px | `iTunesArtwork@2x.png` |
+
 
 ## Useful Resources
 
