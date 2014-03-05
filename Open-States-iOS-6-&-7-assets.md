@@ -26,7 +26,7 @@ Visible in bg while using app on iPad. Not full width because PSStackedViewContr
 | 780x768 px | `StackedBackground-Landscape.png` |
 | 1560x1536 px | `StackedBackground-Landscape@2x.png` |
 | 523x1024 px | `StackedBackground-Portrait.png` |
-| 1046x1536 px | `StackedBackground-Portrait@2x.png` |
+| 1046x2048 px | `StackedBackground-Portrait@2x.png` |
 
 
 ## Icons
