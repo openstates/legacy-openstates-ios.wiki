@@ -19,14 +19,14 @@ Also, Xcode compresses images, so running them through a tool like ImageOptim pr
 
 ## iPad background images
 
-Visible in bg while using app on iPad
+Visible in bg while using app on iPad. Not full width because PSStackedViewController.
 
 | Resolution | Image names |
 | --------- | ----------- |
-| 1024x768 px | `StackedBackground-Portrait.png` |
-| 1536x2048 px | `StackedBackground-Portrait@2x.png` |
-| 768x1024 px | `StackedBackground-Landscape.png` |
-| 2048x1536 px | `StackedBackground-Landscape@2x.png` |
+| 780x768 px | `StackedBackground-Landscape.png` |
+| 1560x1536 px | `StackedBackground-Landscape@2x.png` |
+| 523x1024 px | `StackedBackground-Portrait.png` |
+| 1046x1536 px | `StackedBackground-Portrait@2x.png` |
 
 
 ## Icons
