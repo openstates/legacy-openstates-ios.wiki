@@ -6,3 +6,4 @@ A complete rewrite of OpenStates app, likely backed with OCDKit.
 - Saved Locations: a default State plus saved "Favorites". If we include cities, a default city
 - Full iOS 7/8 redesign
 - MapBox GL maps
+- improved sharing of links, pages on openstates.org, the app itself, etc.
