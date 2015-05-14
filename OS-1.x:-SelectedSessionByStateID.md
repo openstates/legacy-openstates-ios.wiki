@@ -1,6 +1,8 @@
 OpenStates 1.x stores a session string for various states in `Library/Preferences/org.openstates.plist`. This looks like manually-selected session strings.
 
 
+> Greg's comments: yep, if memory serves, this was an attempt to persist the last-browsed session for any given state that the user navigated to. That way, inter-app URL schema links would have a chance of working (like with watched bill notifications). Also the session setting would be restored when returning to that state. 
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
