@@ -7,6 +7,7 @@ A complete rewrite of OpenStates app, likely backed with OCDKit.
   - Old format example: `tx||833||HB 24`
 - Saved Locations: a default State plus saved "Favorites". If we include cities, a default city
 - Full iOS 7/8 redesign
+- Better Voiceover support
 - Make sure legislative session is front-and-center if it is used as a filter (1.x app filters on session, but it is not obvious)
 - MapBox GL maps
 - improved sharing of links, pages on openstates.org, the app itself, etc.
